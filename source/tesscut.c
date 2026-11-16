@@ -17,7 +17,7 @@
 #define TESS_BORDERGAP 0.02f  // Points this close to a border line are pushed off it (cells), so
                               // crossings there are well apart and come out in the right order
 
-// Lizard: traced (notes/tools/tess/tess_trace.c) from a teacher's Escher-inspired example in
+// Lizard: traced from a teacher's Escher-inspired example in
 // https://www.livescience.com/50027-tessellation-tiling.html (its corners are a regular
 // hexagon within 2 degrees). Each free edge is averaged with its turned partner, simplified,
 // and its corners sharpened (lines fitted per segment, crossed; cut-off corners collapsed).
@@ -43,7 +43,7 @@ static const TessShape tess_lizard = { {
   { sizeof tess_liz4 / sizeof(float) / 2, tess_liz4 },
 }, TESS_LATTICE_HEX };
 
-// Pinwheel: from a quilt (notes/tools/quilt/: a pinwheel star of 18 grid squares, a 4 x 4 middle
+// Pinwheel: from a quilt (a pinwheel star of 18 grid squares, a 4 x 4 middle
 // with its corners cut on the diagonal and one square arm per side, set on a 45 degree grid).
 // Its side between two corners is this sawtooth, point-symmetric about its middle.
 static const float tess_pin0[] = { 1 / 6.0f, -1 / 6.0f, 0.5f, 1 / 6.0f, 0.5f, -1 / 6.0f, 5 / 6.0f, 1 / 6.0f };

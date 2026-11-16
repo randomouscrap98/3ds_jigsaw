@@ -11,7 +11,7 @@
 #endif
 
 static const PottsStyle pottscut_styles[POTTSCUT_STYLES] = {
-  // Picked by the user from sweeps (ignore/potts/noise_t8/e_cool_smooth12.png): very snaky,
+  // Picked by the user from sweeps: very snaky,
   // annealed and smoothed so the lines aren't fuzzy
   { .res = 10, .sweeps = 100, .temp = 8, .adhesion = 1, .larea = 0.1f, .lperim = 0.05f, .perim = 2.6f, .smooth = 12,
     .cool = 0.3f },

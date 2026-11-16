@@ -32,7 +32,7 @@ typedef struct {
 } MazeStyle;
 
 #define MAZECUT_STYLE_DEFAULT 0
-#define MAZECUT_STYLE_CURLY 1     // User marked important: ignore/maze/spiral/curl0.85_flip0.25.png
+#define MAZECUT_STYLE_CURLY 1     // User marked important (curl 0.85, flip 0.25)
 #define MAZECUT_STYLES 2
 const MazeStyle * mazecut_style(uint8_t style);
 

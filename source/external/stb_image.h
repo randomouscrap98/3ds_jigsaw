@@ -1,4 +1,4 @@
-/* stb_image v2.30 (nothings/stb), patched by 3ds_jigsaw: search "3ds_jigsaw patch"; see notes/research/stb-image-patches.md. */
+/* stb_image v2.30 (nothings/stb), patched by 3ds_jigsaw: search "3ds_jigsaw patch" */
 /* stb_image - v2.30 - public domain image loader - http://nothings.org/stb
                                   no warranty implied; use at your own risk
 
